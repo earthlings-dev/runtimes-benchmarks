@@ -1,0 +1,25 @@
+{
+  "name": "runtimes-benchmarks",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "bench": "./run.sh",
+    "bench:http": "./run.sh http_echo",
+    "bench:json": "./run.sh json",
+    "bench:crypto": "./run.sh crypto",
+    "bench:ts": "./run.sh ts_typecheck",
+    "bench:build": "./run.sh build_transpile",
+    "bench:cold": "./run.sh cold_start",
+    "bench:io": "./run.sh io",
+    "env": "node --experimental-strip-types scripts/collect_env.ts",
+    "summarize": "node --experimental-strip-types scripts/summarize.ts"
+  },
+  "dependencies": {
+    "esbuild": "^0.24.0",
+    "typescript": "^5.7.0"
+  }
+}
